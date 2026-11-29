@@ -1,0 +1,608 @@
+{
+"date": "2026-11-29",
+"chs": [],
+"news": [
+{
+"src": "Труба под Неглинной",
+"title": "Программа льготного автокредитования может остановиться к марту 2027 года",
+"link": "https://t.me/trubapodneglinnoy/15498",
+"desc": "Программа льготного автокредитования может остановиться к марту 2027 года Действие программы льготного автокредитования рискует остановиться уже к марту 2027 года. Заложенных средств в размере 7 млрд рублей, согласно оценке главы «Автостата» Целикова, хватит лишь на четыре месяца выдачи займов. В текущем году на программу льготных автокредитов направляли существенно больший объем финансирования — 20 млрд рублей. Однако даже этих средств рынку не хватило до конца года: весь лимит был полностью исчерпан уже в сентябре. 👉 Будем держать руку на пульсе, не переключайте канал! 👇 @trubapodneglinnoy",
+"dt": "2026-11-28 18:29:23+00:00",
+"via": "https://t.me/trubapodneglinnoy/15498",
+"ext": [],
+"repeat": false,
+"feed_desc": "Программа льготного автокредитования может остановиться к марту 2027 года\n\nДействие программы льготного автокредитования рискует остановиться уже к марту 2027 года. Заложенных средств в размере 7 млрд рублей, согласно оценке главы «Автостата» Целикова, хватит лишь на четыре месяца выдачи займов.\n\nВ текущем году на программу льготных автокредитов направляли существенно больший объем финансирования ",
+"_source_validation": {
+"issue_date": "2026-11-29",
+"attempts": [
+{
+"requested_url": "https://t.me/s/trubapodneglinnoy/15498",
+"status": "verified",
+"final_url": "https://t.me/s/trubapodneglinnoy/15498",
+"http_status": 200,
+"source_url": "https://t.me/trubapodneglinnoy/15498",
+"canonical_url": null,
+"content_chars": 598,
+"content_excerpt": "Программа льготного автокредитования может остановиться к марту 2027 года Действие программы льготного автокредитования рискует остановиться уже к марту 2027 года. Заложенных средств в размере 7 млрд рублей, согласно оценке главы «Автостата» Целикова, хватит лишь на четыре месяца выдачи займов. В текущем году на программу льготных автокредитов направляли существенно больший объем финансирования — 20 млрд рублей. Однако даже этих средств рынку не хватило до конца года: весь лимит был полностью исчерпан уже в сентябре. 👉 Будем держать руку на пульсе, не переключайте канал! 👇 @trubapodneglinnoy",
+"identity_tokens": [
+"автокр",
+"года",
+"льготн",
+"марту",
+"может",
+"остано",
+"програ"
+],
+"article_date": "2026-11-28",
+"article_date_origin": "time.datetime",
+"verified_url": "https://t.me/trubapodneglinnoy/15498",
+"reason": null
+}
+]
+}
+}
+],
+"quotes": {
+"ts": "2026-11-29T05:21:27+00:00",
+"date": "2026-11-29",
+"data": {
+"source": "iss.moex.com (открытый ISS API, без ключа)",
+"not_listed": {
+"Газпромбанк": "акции не торгуются, публичны только облигации ГПБ",
+"Wildberries (RWB)": "непубличная компания, акций в обращении нет",
+"Альфа-Банк": "непубличная, акции не торгуются",
+"Райффайзенбанк": "дочка RBI, на Мосбирже не торгуется",
+"Почта Банк": "непубличная, вошёл в периметр ВТБ"
+},
+"tickers": {
+"SBER": {
+"ok": true,
+"name": "Сбербанк",
+"last_close": 288.6,
+"last_date": "2026-11-27",
+"now": 288.6,
+"cap_rub": 6229993192800,
+"chg_1d": 1.22,
+"chg_1w": 0.3,
+"chg_1m": -3.21,
+"alpha_1d": -0.2,
+"alpha_1w": -0.15,
+"alpha_1m": 3.09,
+"turnover_rub": 5148214315.1,
+"turnover_vs_median20": 0.84,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 285.11,
+"after": 288.6,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 1.22,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 287.74,
+"after": 288.6,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": 0.3,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 298.18,
+"after": 288.6,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": -3.21,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"VTBR": {
+"ok": true,
+"name": "ВТБ",
+"last_close": 57.55,
+"last_date": "2026-11-27",
+"now": 57.55,
+"cap_rub": 743992957240.8,
+"chg_1d": 1.17,
+"chg_1w": 3.31,
+"chg_1m": -0.9,
+"alpha_1d": -0.25,
+"alpha_1w": 2.86,
+"alpha_1m": 5.4,
+"turnover_rub": 3920713452.38,
+"turnover_vs_median20": 0.8,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 56.885,
+"after": 57.55,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 1.17,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 55.705,
+"after": 57.55,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": 3.31,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 58.07,
+"after": 57.55,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": -0.9,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"T": {
+"ok": true,
+"name": "Т-Технологии",
+"last_close": 285.02,
+"last_date": "2026-11-27",
+"now": 285.02,
+"cap_rub": 764636795057.2,
+"chg_1d": 1.94,
+"chg_1w": 2.22,
+"chg_1m": 2.9,
+"alpha_1d": 0.52,
+"alpha_1w": 1.77,
+"alpha_1m": 9.2,
+"turnover_rub": 3475595617.36,
+"turnover_vs_median20": 0.65,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 279.6,
+"after": 285.02,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 1.94,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 278.84,
+"after": 285.02,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": 2.22,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 276.98,
+"after": 285.02,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": 2.9,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"SVCB": {
+"ok": true,
+"name": "Совкомбанк",
+"last_close": 10.87,
+"last_date": "2026-11-27",
+"now": 10.87,
+"cap_rub": 244751408197.35,
+"chg_1d": -0.32,
+"chg_1w": 0.46,
+"chg_1m": 0.14,
+"alpha_1d": -1.74,
+"alpha_1w": 0.01,
+"alpha_1m": 6.44,
+"turnover_rub": 429231454.5,
+"turnover_vs_median20": 0.45,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 10.905,
+"after": 10.87,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": -0.32,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 10.82,
+"after": 10.87,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": 0.46,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 10.855,
+"after": 10.87,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": 0.14,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"MBNK": {
+"ok": true,
+"name": "МТС Банк",
+"last_close": 932,
+"last_date": "2026-11-27",
+"now": 932,
+"cap_rub": 34974825684,
+"chg_1d": 0.7,
+"chg_1w": -0.53,
+"chg_1m": -1.95,
+"alpha_1d": -0.72,
+"alpha_1w": -0.98,
+"alpha_1m": 4.35,
+"turnover_rub": 28772751.5,
+"turnover_vs_median20": 0.49,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 925.5,
+"after": 932,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 0.7,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 937,
+"after": 932,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": -0.53,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 950.5,
+"after": 932,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": -1.95,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"OZON": {
+"ok": true,
+"name": "Озон",
+"last_close": 3517,
+"last_date": "2026-11-27",
+"now": 3517,
+"cap_rub": 761127098961,
+"chg_1d": 0.87,
+"chg_1w": 1.96,
+"chg_1m": -3.25,
+"alpha_1d": -0.55,
+"alpha_1w": 1.51,
+"alpha_1m": 3.05,
+"turnover_rub": 2008968326.5,
+"turnover_vs_median20": 0.56,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 3486.5,
+"after": 3517,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 0.87,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 3449.5,
+"after": 3517,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": 1.96,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 3635,
+"after": 3517,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": -3.25,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"YDEX": {
+"ok": true,
+"name": "Яндекс",
+"last_close": 3259.5,
+"last_date": "2026-11-27",
+"now": 3259.5,
+"cap_rub": 1293718624000.5,
+"chg_1d": 0.71,
+"chg_1w": -0.55,
+"chg_1m": -7.65,
+"alpha_1d": -0.71,
+"alpha_1w": -1.0,
+"alpha_1m": -1.35,
+"turnover_rub": 1498799778,
+"turnover_vs_median20": 0.52,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 3236.5,
+"after": 3259.5,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 0.71,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 3277.5,
+"after": 3259.5,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": -0.55,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 3529.5,
+"after": 3259.5,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": -7.65,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"RENI": {
+"ok": true,
+"name": "Ренессанс Страхование",
+"last_close": 64.96,
+"last_date": "2026-11-27",
+"now": 64.96,
+"cap_rub": 36179652588.8,
+"chg_1d": 0.03,
+"chg_1w": -2.73,
+"chg_1m": -8.46,
+"alpha_1d": -1.39,
+"alpha_1w": -3.18,
+"alpha_1m": -2.16,
+"turnover_rub": 79899265.2,
+"turnover_vs_median20": 1.31,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 64.94,
+"after": 64.96,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 0.03,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 66.78,
+"after": 64.96,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": -2.73,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 70.96,
+"after": 64.96,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": -8.46,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"BSPB": {
+"ok": true,
+"name": "Банк Санкт-Петербург",
+"last_close": 242.63,
+"last_date": "2026-11-27",
+"now": 242.63,
+"cap_rub": 106543130219.93,
+"chg_1d": 2.5,
+"chg_1w": 0.17,
+"chg_1m": -7.02,
+"alpha_1d": 1.08,
+"alpha_1w": -0.28,
+"alpha_1m": -0.72,
+"turnover_rub": 88692656.3,
+"turnover_vs_median20": 1.01,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 236.72,
+"after": 242.63,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 2.5,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 242.21,
+"after": 242.63,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": 0.17,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 260.94,
+"after": 242.63,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": -7.02,
+"index_change": -6.3
+}
+},
+"flags": []
+},
+"CBOM": {
+"ok": true,
+"name": "МКБ",
+"last_close": 10.024,
+"last_date": "2026-11-27",
+"now": 10.024,
+"cap_rub": 335099411696.78,
+"chg_1d": 2.8,
+"chg_1w": 0.04,
+"chg_1m": -3.84,
+"alpha_1d": 1.38,
+"alpha_1w": -0.41,
+"alpha_1m": 2.46,
+"turnover_rub": 118751189.8,
+"turnover_vs_median20": 1.44,
+"periods": {
+"1d": {
+"start_date": "2026-11-26",
+"end_date": "2026-11-27",
+"before": 9.751,
+"after": 10.024,
+"index_before": 2331.76,
+"index_after": 2364.93,
+"change": 2.8,
+"index_change": 1.42
+},
+"1w": {
+"start_date": "2026-11-20",
+"end_date": "2026-11-27",
+"before": 10.02,
+"after": 10.024,
+"index_before": 2354.4,
+"index_after": 2364.93,
+"change": 0.04,
+"index_change": 0.45
+},
+"1m": {
+"start_date": "2026-10-27",
+"end_date": "2026-11-27",
+"before": 10.424,
+"after": 10.024,
+"index_before": 2524.06,
+"index_after": 2364.93,
+"change": -3.84,
+"index_change": -6.3
+}
+},
+"flags": []
+}
+},
+"errors": [],
+"index": {
+"IMOEX": {
+"chg_1d": 1.42,
+"chg_1w": 0.45,
+"chg_1m": -6.3,
+"last": 2364.93
+}
+},
+"delta": {
+"SBER": {
+"prev_close": 288.6,
+"move_since_prev": 0.0
+},
+"VTBR": {
+"prev_close": 57.55,
+"move_since_prev": 0.0
+},
+"T": {
+"prev_close": 285.02,
+"move_since_prev": 0.0
+},
+"SVCB": {
+"prev_close": 10.87,
+"move_since_prev": 0.0
+},
+"MBNK": {
+"prev_close": 932,
+"move_since_prev": 0.0
+},
+"OZON": {
+"prev_close": 3517,
+"move_since_prev": 0.0
+},
+"YDEX": {
+"prev_close": 3259.5,
+"move_since_prev": 0.0
+},
+"RENI": {
+"prev_close": 64.96,
+"move_since_prev": 0.0
+},
+"BSPB": {
+"prev_close": 242.63,
+"move_since_prev": 0.0
+},
+"CBOM": {
+"prev_close": 10.024,
+"move_since_prev": 0.0
+}
+}
+}
+},
+"digest": "<b>Сводка за 29.11.2026</b>\n\n<b>Условия у банков</b>\nПодтверждённых изменений условий не найдено: проверено 25 из 34 страниц у 10 банков.\n\n<b>Новости</b>\nВ проверенных источниках нет дополнительных новостей, прошедших отбор.",
+"n_pages": 25,
+"n_banks": 10,
+"streak": 1,
+"page_facts": [],
+"version": "1.13.5+d050cc6"
+}

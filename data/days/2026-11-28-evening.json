@@ -1,0 +1,57 @@
+{
+"date": "2026-11-28",
+"ts": "2026-11-28T20:00:02.213420+00:00",
+"version": "1.13.5+d050cc6",
+"input": [
+{
+"src": "sia.ru",
+"title": "Средняя ПСК по кредитам наличными вновь превысила 30%.",
+"link": "https://sia.ru/?action=show_news&id=16835246&section=484",
+"desc": "Средняя ПСК по кредитам наличными вновь превысила 30% 27 ноября 2026 Индекс полной стоимости кредита (ПСК) наличными, рассчитываемый Финуслугами, по состоянию на 26 ноября 2026 года составил 30,11% годовых — на 0,14 п.п. выше значения 19 но",
+"dt": "2026-11-27T00:17:00+00:00",
+"repeat": false
+},
+{
+"src": "vedomosti.ru",
+"title": "ЦБ рассказал, как МФО обходят лимиты по займам",
+"link": "https://www.vedomosti.ru/finance/articles/2026/11/26/1415427-mfo-obhodyat-limiti",
+"desc": "Главная / Финансы / 26 ноября, 00:13 ЦБ рассказал, как МФО обходят лимиты по займам Регулятор пообещал применять надзорные меры, но рынок видит в этом последнюю возможность удержать граждан от нелегальных кредиторов Екатерина Литова Максим ",
+"dt": "2026-11-25T21:13:00+00:00",
+"repeat": false
+}
+],
+"items": [
+{
+"title": "Средняя ПСК по кредитам наличными вновь превысила 30%.",
+"src": "sia.ru",
+"link": "https://sia.ru/?action=show_news&id=16835246&section=484",
+"article_chars": 910,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "ЦБ рассказал, как МФО обходят лимиты по займам",
+"src": "vedomosti.ru",
+"link": "https://www.vedomosti.ru/finance/articles/2026/11/26/1415427-mfo-obhodyat-limiti",
+"article_chars": 832,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+}
+],
+"text": "",
+"dropped": 2,
+"kept": 0,
+"judged": 0,
+"cost_usd": 0.0,
+"seconds": 708,
+"extraction_failures": 2,
+"source_failures": 0
+}
