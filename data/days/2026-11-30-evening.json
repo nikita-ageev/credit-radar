@@ -1,0 +1,221 @@
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T20:00:07.310503+00:00",
+"version": "1.13.5+9ec111c",
+"input": [
+{
+"src": "Прайм",
+"title": "ЦБ назвал число россиян с кредитными картами с середины 2025 года",
+"link": "https://1prime.ru/20261130/tsb-875671749.html",
+"desc": "",
+"dt": "2026-11-30T18:20:17+03:00",
+"repeat": false
+},
+{
+"src": "Банк России (канал)",
+"title": "Качество обслуживания новых розничных кредитов постепенно улучшается",
+"link": "http://www.cbr.ru/Collection/Collection/File/64563/inf-material_bki_2026fh.pdf",
+"desc": "🪙 Качество обслуживания новых розничных кредитов постепенно улучшается\n\n🟣 Меры Банка России по ограничению закредитованности и ужесточение кредитной политики банков привели к тому, что по ипотечным и необеспеченным потребительским кредитам, полученным с 2025 года, заемщики реже допускают просрочку, чем по кредитам, выданным в 2023–2024 годах.\n\n🟣 Банки стали значительно лучше выявлять риски уже на ",
+"dt": "2026-11-30T15:01:16+00:00",
+"via": "https://t.me/centralbank_russia/3994",
+"ext": [
+"http://www.cbr.ru/Collection/Collection/File/64563/inf-material_bki_2026fh.pdf"
+],
+"repeat": false
+},
+{
+"src": "Прайм",
+"title": "ЦБ отметил снижение популярности кредитов наличными",
+"link": "https://1prime.ru/20261130/tsb-875671575.html",
+"desc": "",
+"dt": "2026-11-30T18:20:12+03:00",
+"repeat": false
+},
+{
+"src": "Прайм",
+"title": "ЦБ назвал число заемщиков МФО, имеющих остаток задолженности по займам",
+"link": "https://1prime.ru/20261130/tsb-875671652.html",
+"desc": "",
+"dt": "2026-11-30T18:20:15+03:00",
+"repeat": false
+},
+{
+"src": "Банк России (также Коммерсантъ)",
+"title": "Обзор рынка ипотечного жилищного кредитования за октябрь 2026 года",
+"link": "https://www.cbr.ru/statistics/bank_sector/mortgage/#a_143737",
+"desc": "",
+"dt": "2026-11-30T19:08:41+03:00",
+"repeat": false
+},
+{
+"src": "Прайм",
+"title": "Bharat Petroleum планирует привлечь кредиты на $9 млрд для строительства НПЗ",
+"link": "https://1prime.ru/20261130/npz-875674724.html",
+"desc": "",
+"dt": "2026-11-30T19:00:18+03:00",
+"repeat": false
+},
+{
+"src": "Прайм (также ria.ru)",
+"title": "Банки стали чаще одобрять заявки на кредит, заявил Банк России",
+"link": "https://1prime.ru/20261130/banki-875672616.html",
+"desc": "",
+"dt": "2026-11-30T18:29:38+03:00",
+"repeat": false
+},
+{
+"src": "Прайм (также Интерфакс)",
+"title": "ЦБ отметил признаки стабилизации числа заемщиков, подлежащих банкротству",
+"link": "https://1prime.ru/20261130/tsb-875672418.html",
+"desc": "",
+"dt": "2026-11-30T18:26:33+03:00",
+"repeat": false
+},
+{
+"src": "ТАСС",
+"title": "ЦБ заявил о росте числа заемщиков по кредитам и займам в РФ в I полугодии",
+"link": "https://tass.ru/ekonomika/28369769",
+"desc": "Оно составило 49,3 млн человек",
+"dt": "2026-11-30T18:23:17+03:00",
+"repeat": false
+},
+{
+"src": "Прайм",
+"title": "Суд признал банкротом экс-главу кредитного управления МАСТ-Банка Желобаеву",
+"link": "https://1prime.ru/20261130/sud-875668745.html",
+"desc": "",
+"dt": "2026-11-30T16:28:28+03:00",
+"repeat": false
+}
+],
+"items": [
+{
+"title": "ЦБ назвал число россиян с кредитными картами с середины 2025 года",
+"src": "Прайм",
+"link": "https://1prime.ru/20261130/tsb-875671749.html",
+"article_chars": 1533,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Качество обслуживания новых розничных кредитов постепенно улучшается",
+"src": "Банк России (канал)",
+"link": "http://www.cbr.ru/Collection/Collection/File/64563/inf-material_bki_2026fh.pdf",
+"article_chars": 7000,
+"article_how": "pdf",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "ЦБ отметил снижение популярности кредитов наличными",
+"src": "Прайм",
+"link": "https://1prime.ru/20261130/tsb-875671575.html",
+"article_chars": 867,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "ЦБ назвал число заемщиков МФО, имеющих остаток задолженности по займам",
+"src": "Прайм",
+"link": "https://1prime.ru/20261130/tsb-875671652.html",
+"article_chars": 1477,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Обзор рынка ипотечного жилищного кредитования за октябрь 2026 года",
+"src": "Банк России (также Коммерсантъ)",
+"link": "https://www.cbr.ru/statistics/bank_sector/mortgage/#a_143737",
+"article_chars": 6828,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Bharat Petroleum планирует привлечь кредиты на $9 млрд для строительства НПЗ",
+"src": "Прайм",
+"link": "https://1prime.ru/20261130/npz-875674724.html",
+"article_chars": 1061,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Банки стали чаще одобрять заявки на кредит, заявил Банк России",
+"src": "Прайм (также ria.ru)",
+"link": "https://1prime.ru/20261130/banki-875672616.html",
+"article_chars": 1741,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "ЦБ отметил признаки стабилизации числа заемщиков, подлежащих банкротству",
+"src": "Прайм (также Интерфакс)",
+"link": "https://1prime.ru/20261130/tsb-875672418.html",
+"article_chars": 2748,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "ЦБ заявил о росте числа заемщиков по кредитам и займам в РФ в I полугодии",
+"src": "ТАСС",
+"link": "https://tass.ru/ekonomika/28369769",
+"article_chars": 316,
+"article_how": "браузер/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Суд признал банкротом экс-главу кредитного управления МАСТ-Банка Желобаеву",
+"src": "Прайм",
+"link": "https://1prime.ru/20261130/sud-875668745.html",
+"article_chars": 917,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+}
+],
+"text": "",
+"dropped": 10,
+"kept": 0,
+"judged": 0,
+"cost_usd": 0.0,
+"seconds": 2534,
+"extraction_failures": 10,
+"source_failures": 0
+}
