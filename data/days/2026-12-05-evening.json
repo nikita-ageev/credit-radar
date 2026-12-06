@@ -1,0 +1,157 @@
+{
+"date": "2026-12-05",
+"ts": "2026-12-05T20:00:01.930985+00:00",
+"version": "1.13.5+824bf05",
+"input": [
+{
+"src": "finmarket.ru",
+"title": "Банк России может рассмотреть повышение антициклической надбавки из-за рисков избыточного роста кредитования",
+"link": "https://www.finmarket.ru/news/6764285",
+"desc": "Банк России может рассмотреть повышение антициклической надбавки из-за рисков избыточного роста кредитования 4 декабря. FINMARKET.RU - Высокие темпы роста кредитования, составившие на 1 ноября 12,3% в годовом выражении, создают риски для ба",
+"dt": "2026-12-04T14:12:00+00:00",
+"repeat": false
+},
+{
+"src": "uralpolit.ru",
+"title": "Кому на Урале легче получить кредитные карты: топ регионов",
+"link": "https://uralpolit.ru/news/urfo/03-12-2026/326887",
+"desc": "3 декабря 2026 г., 15:51 Кому на Урале легче получить кредитные карты: топ регионов За десять месяцев жители Свердловской области оформили 429 тысяч новых кредиток Изображение сгенерировано с помощью ИИ / Маргарита Неклюдова УРФО, 3 декабря",
+"dt": "2026-12-03T10:51:00+00:00",
+"repeat": false
+},
+{
+"src": "cryptium.ru",
+"title": "ЦБ: просрочка по потребкредитам стабилизировалась на 13,1%, портфель вырос на 6,4%",
+"link": "https://cryptium.ru/novosti/cb-potrebkredity-prosrochka-13-1-procenta-portfel-6-4-2026/",
+"desc": "ЦБ: просрочка по потребкредитам стабилизировалась на 13,1%, портфель вырос на 6,4% 05.12.2026 Ольга Сергеева Банк России 4 декабря 2026 года опубликовал Обзор финансовой стабильности: портфель необеспеченных потребительских кредитов за май–",
+"dt": "2026-12-05T06:39:00+00:00",
+"repeat": false
+},
+{
+"src": "kommersant.ru",
+"title": "Выдача потребительских кредитов в Петербурге выросла на 16,2%",
+"link": "https://www.kommersant.ru/doc/9148765",
+"desc": "Выдача потребительских кредитов в Петербурге выросла на 16% 03.12.2026, 12:28 Банки за январь-октябрь 2026 года выдали жителям Петербурга потребительские кредиты на 956,3 млрд руб. Это на 16,2% больше, чем за аналогичный период прошлого год",
+"dt": "2026-12-03T09:28:00+00:00",
+"repeat": false
+},
+{
+"src": "СРО МиР",
+"title": "Аналитика по рынку микрофинансирования за 3-ий квартал 2026 года",
+"link": "https://npmir.ru/news/otr-news/12620/",
+"dt": "2026-12-03T12:00:00+03:00",
+"desc": "",
+"repeat": false
+},
+{
+"src": "Банк России",
+"title": "Разработка проектов нормативных актов, регулирующих отчетность кредитных организаций",
+"link": "https://www.cbr.ru/statistics/reporting/optimization/#a_159181",
+"desc": "",
+"dt": "2026-12-03T12:14:58+03:00",
+"repeat": false
+},
+{
+"src": "sravni.ru",
+"title": "Долговая нагрузка россиян упала до минимума с 2019 года: сколько люди тратят на выплату кредитов",
+"link": "https://www.sravni.ru/novost/2026/12/4/dolgovaya-nagruzka-rossiyan-upala-do-minimuma-s-2019-goda-skolko-lyudi-tratyat-na-vyplatu-kreditov/",
+"desc": "Долговая нагрузка россиян упала до минимума с 2019 года: сколько люди тратят на выплату кредитов Доля доходов россиян, направляемых на обслуживание кредитов, снизилась до 8,8% и обновила минимум с 2019 года. Банк России одновременно предупр",
+"dt": "2026-12-04T12:36:00+00:00",
+"repeat": false
+}
+],
+"items": [
+{
+"title": "Банк России может рассмотреть повышение антициклической надбавки из-за рисков избыточного роста кредитования",
+"src": "finmarket.ru",
+"link": "https://www.finmarket.ru/news/6764285",
+"article_chars": 4777,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Кому на Урале легче получить кредитные карты: топ регионов",
+"src": "uralpolit.ru",
+"link": "https://uralpolit.ru/news/urfo/03-12-2026/326887",
+"article_chars": 2736,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "ЦБ: просрочка по потребкредитам стабилизировалась на 13,1%, портфель вырос на 6,4%",
+"src": "cryptium.ru",
+"link": "https://cryptium.ru/novosti/cb-potrebkredity-prosrochka-13-1-procenta-portfel-6-4-2026/",
+"article_chars": 2325,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Выдача потребительских кредитов в Петербурге выросла на 16,2%",
+"src": "kommersant.ru",
+"link": "https://www.kommersant.ru/doc/9148765",
+"article_chars": 1347,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Аналитика по рынку микрофинансирования за 3-ий квартал 2026 года",
+"src": "СРО МиР",
+"link": "https://npmir.ru/news/otr-news/12620/",
+"article_chars": 7000,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Разработка проектов нормативных актов, регулирующих отчетность кредитных организаций",
+"src": "Банк России",
+"link": "https://www.cbr.ru/statistics/reporting/optimization/#a_159181",
+"article_chars": 1854,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Долговая нагрузка россиян упала до минимума с 2019 года: сколько люди тратят на выплату кредитов",
+"src": "sravni.ru",
+"link": "https://www.sravni.ru/novost/2026/12/4/dolgovaya-nagruzka-rossiyan-upala-do-minimuma-s-2019-goda-skolko-lyudi-tratyat-na-vyplatu-kreditov/",
+"article_chars": 3275,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+}
+],
+"text": "",
+"dropped": 7,
+"kept": 0,
+"judged": 0,
+"cost_usd": 0.0,
+"seconds": 1895,
+"extraction_failures": 7,
+"source_failures": 0
+}
