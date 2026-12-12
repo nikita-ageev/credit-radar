@@ -1,0 +1,220 @@
+{
+"date": "2026-12-11",
+"ts": "2026-12-11T20:00:01.746486+00:00",
+"version": "1.13.6+196c556",
+"input": [
+{
+"src": "gazeta.uz",
+"title": "Кредитная карта Niyat от OFB: финансовый запас для важных покупок",
+"link": "https://www.gazeta.uz/ru/2026/12/11/ofb/",
+"desc": "Кредитная карта Niyat от OFB: финансовый запас для важных покупок – Новости Узбекистана – Gazeta Кредитная карта Niyat от OFB: финансовый запас для важных покупок Orient Finans Bank предлагает кредитную карту Niyat с лимитом до 50 млн сумов",
+"dt": "2026-12-11T10:00:00+00:00",
+"repeat": false
+},
+{
+"src": "НБКИ",
+"title": "НБКИ: в ноябре 2026 года доля отказов по заявкам на потребительские кредиты составила 78,2% ",
+"link": "https://nbki.ru/company/news/nbki_v_noyabre_2026_goda_dolya_otkazov_po_zayavkam_na_potrebitelskie_kredity_sostavila_78_2_/",
+"dt": "2026-12-11T00:00:00+03:00",
+"desc": "",
+"repeat": false
+},
+{
+"src": "Ведомости",
+"title": "Люди с доходом от 100 000 рублей все чаще берут микрозаймы",
+"link": "https://www.vedomosti.ru/finance/news/2026/12/11/1420080-chasche-berut-mikrozaimi",
+"desc": "",
+"dt": "2026-12-11T14:26:25+03:00",
+"repeat": false
+},
+{
+"src": "Банк России",
+"title": "Решение Совета директоров Банка России об установлении уровней кредитных рейтингов в соответствии с Указанием Банка России от 26 мая 2025 года № 7062-У «О методике определения величины собственных средств администратора индикаторов»",
+"link": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-04_34_02/",
+"desc": "",
+"dt": "2026-12-10T16:47:05+03:00",
+"repeat": false
+},
+{
+"src": "Прайм (также Frank Media)",
+"title": "Агентство НКР снизило кредитный рейтинг группы \"Самолет\" до CCC.ru",
+"link": "https://1prime.ru/20261211/nkr-875964625.html",
+"desc": "",
+"dt": "2026-12-11T17:44:20+03:00",
+"repeat": false
+},
+{
+"src": "Известия",
+"title": "Банк Raiffeisen устранил выявленные ЦБ РФ нарушения",
+"link": "https://iz.ru/2217877/bank-raiffeisen-ustranil-vyiavlennye-tcb-rf-narusheniia-izi",
+"desc": "<p>Банк Raiffeisen устранил нарушения антисанкционного указа, выявленные Центральным банком (ЦБ) России при проверке депозитарной деятельности кредитной организации. Об этом 11 декабря сообщили в пресс-службе Raiffeisen.</p><p>В кредитной о",
+"dt": "2026-12-11T18:33:51+03:00",
+"repeat": false
+},
+{
+"src": "Коммерсантъ",
+"title": "ЦБ оштрафовал Райффайзенбанк на 5 млн рублей",
+"link": "https://www.kommersant.ru/doc/9182754",
+"desc": "Банк России оштрафовал Райффайзенбанк на 5 млн руб. В сообщении регулятора отмечается, что кредитная организация допустила нарушения при осуществлении депозитарной деятельности на рынке ценных бумаг.",
+"dt": "2026-12-11T16:18:56+03:00",
+"repeat": false
+},
+{
+"src": "Финтехно",
+"title": "У крупного акционера «М.Видео» появляется собственный банк.",
+"link": "https://t.me/fintexno/8917",
+"desc": "У крупного акционера «М.Видео» появляется собственный банк. Инвестиционный холдинг SFI, связанный с семьёй Гуцериевых, приобретает «Агропромкредит» за 1,43 млрд рублей. На фоне трансформации ретейлера в мультикатегорийный маркетплейс логично предположить, что банк станет его финансовым партнёром — но пока всё не так однозначно.\n\nХронология такая:\n\n⚪️ 26 октября SFI выиграл аукцион по продаже банка",
+"dt": "2026-12-11T09:52:01+00:00",
+"via": "https://t.me/fintexno/8917",
+"ext": [],
+"repeat": false
+},
+{
+"src": "Прайм (также Известия, ТАСС)",
+"title": "Соцжилье нужно развивать, но средства программы льготной ипотеки не помогут этому - Путин",
+"link": "https://1prime.ru/20261211/sotszhilja-875968030.html",
+"desc": "",
+"dt": "2026-12-11T19:36:19+03:00",
+"repeat": false
+},
+{
+"src": "Известия",
+"title": "Путин против идеи развивать социальное жилье вместо льготной ипотеки",
+"link": "https://iz.ru/2217917/video/putin-protiv-idei-razvivat-sotcialnoe-zhile-vmesto-lgotnoi-ipoteki",
+"desc": "",
+"dt": "2026-12-11T19:15:45+03:00",
+"repeat": false
+}
+],
+"items": [
+{
+"title": "Кредитная карта Niyat от OFB: финансовый запас для важных покупок",
+"src": "gazeta.uz",
+"link": "https://www.gazeta.uz/ru/2026/12/11/ofb/",
+"article_chars": 829,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "НБКИ: в ноябре 2026 года доля отказов по заявкам на потребительские кредиты составила 78,2% ",
+"src": "НБКИ",
+"link": "https://nbki.ru/company/news/nbki_v_noyabre_2026_goda_dolya_otkazov_po_zayavkam_na_potrebitelskie_kredity_sostavila_78_2_/",
+"article_chars": 1748,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Люди с доходом от 100 000 рублей все чаще берут микрозаймы",
+"src": "Ведомости",
+"link": "https://www.vedomosti.ru/finance/news/2026/12/11/1420080-chasche-berut-mikrozaimi",
+"article_chars": 2009,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Решение Совета директоров Банка России об установлении уровней кредитных рейтингов в соответствии с Указанием Банка России от 26 мая 2025 года № 7062-У «О методике определения величины собственных средств администратора индикаторов»",
+"src": "Банк России",
+"link": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-04_34_02/",
+"article_chars": 5351,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Агентство НКР снизило кредитный рейтинг группы \"Самолет\" до CCC.ru",
+"src": "Прайм (также Frank Media)",
+"link": "https://1prime.ru/20261211/nkr-875964625.html",
+"article_chars": 1782,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Банк Raiffeisen устранил выявленные ЦБ РФ нарушения",
+"src": "Известия",
+"link": "https://iz.ru/2217877/bank-raiffeisen-ustranil-vyiavlennye-tcb-rf-narusheniia-izi",
+"article_chars": 1411,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "ЦБ оштрафовал Райффайзенбанк на 5 млн рублей",
+"src": "Коммерсантъ",
+"link": "https://www.kommersant.ru/doc/9182754",
+"article_chars": 374,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "У крупного акционера «М.Видео» появляется собственный банк.",
+"src": "Финтехно",
+"link": "https://t.me/fintexno/8917",
+"article_chars": 0,
+"article_how": "канал",
+"extracted": {
+"facts": [],
+"why": ""
+},
+"code_dropped": [],
+"gate": "нет добавочной информации"
+},
+{
+"title": "Соцжилье нужно развивать, но средства программы льготной ипотеки не помогут этому - Путин",
+"src": "Прайм (также Известия, ТАСС)",
+"link": "https://1prime.ru/20261211/sotszhilja-875968030.html",
+"article_chars": 1407,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Путин против идеи развивать социальное жилье вместо льготной ипотеки",
+"src": "Известия",
+"link": "https://iz.ru/2217917/video/putin-protiv-idei-razvivat-sotcialnoe-zhile-vmesto-lgotnoi-ipoteki",
+"article_chars": 286,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+}
+],
+"text": "",
+"dropped": 10,
+"kept": 0,
+"judged": 0,
+"cost_usd": 0.0,
+"seconds": 2524,
+"extraction_failures": 9,
+"source_failures": 0
+}
