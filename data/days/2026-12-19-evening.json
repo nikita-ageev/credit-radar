@@ -1,0 +1,37 @@
+{
+"date": "2026-12-19",
+"ts": "2026-12-19T20:00:02.232699+00:00",
+"version": "1.13.9+f68eb8d",
+"input": [
+{
+"src": "apimarket.ru",
+"title": "НБКИ сообщило о росте числа заемщиков с признаками несостоятельности на 28%- Агентство потребительской информации",
+"link": "https://apimarket.ru/2026/12/18/nbki-soobshhilo-o-roste-chisla-zaemshhikov-s-priznakami-nesostoyatelnosti-na-28/",
+"desc": "НБКИ сообщило о росте числа заемщиков с признаками несостоятельности на 28%- Агентство потребительской информации Платон Аверин· · 18.12.2026 13:30 НБКИ сообщило о росте числа заемщиков с признаками несостоятельности на 28% Фото: Аbn.Аgency",
+"dt": "2026-12-18T10:30:00+00:00",
+"repeat": false
+}
+],
+"items": [
+{
+"title": "НБКИ сообщило о росте числа заемщиков с признаками несостоятельности на 28%- Агентство потребительской информации",
+"src": "apimarket.ru",
+"link": "https://apimarket.ru/2026/12/18/nbki-soobshhilo-o-roste-chisla-zaemshhikov-s-priznakami-nesostoyatelnosti-na-28/",
+"article_chars": 1387,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+}
+],
+"text": "",
+"dropped": 1,
+"kept": 0,
+"judged": 0,
+"cost_usd": 0.0,
+"seconds": 599,
+"extraction_failures": 1,
+"source_failures": 0
+}
