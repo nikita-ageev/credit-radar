@@ -1,0 +1,160 @@
+{
+"date": "2026-12-23",
+"ts": "2026-12-23T20:00:02.485306+00:00",
+"version": "1.13.9+e80c868",
+"input": [
+{
+"src": "Прайм",
+"title": "\"Ренессанс Капитал\" ожидает снижения ключевой ставки ЦБ во втором квартале",
+"link": "https://1prime.ru/20261223/kapital-876295622.html",
+"desc": "",
+"dt": "2026-12-23T15:34:27+03:00",
+"repeat": false
+},
+{
+"src": "economist.kg",
+"title": "До 200 000 сомов и 65 дней без процентов на каждую покупку: BAKAI представил новую кредитную карту",
+"link": "https://economist.kg/novosti-kompanii/2026/12/21/do-200-000-somov-i-65-dnei-bez-protsentov-na-kazhduiu-pokupku-bakai-predstavil-novuiu-kreditnuiu-kartu/",
+"desc": "До 200 000 сомов и 65 дней без процентов на каждую покупку: BAKAI представил новую кредитную карту Economist.KG 21 декабря 2026 17:30 В BAKAI стала доступна кредитная карта с лимитом до 200 000 сомов и честным льготным периодом — 65 дней бе",
+"dt": "2026-12-21T11:30:00+00:00",
+"repeat": false
+},
+{
+"src": "Банк России",
+"title": "Банк России признал бюро кредитных историй Акционерное общество «Технологичное бюро кредитных историй» квалифицированным бюро кредитных историй (23.12.2026)",
+"link": "https://www.cbr.ru/press/PR/?file=639336351843267954CRHIST.htm",
+"desc": "Банк России принял решение о признании бюро кредитных историй Акционерное общество «Технологичное бюро кредитных историй» (АО «Т-БКИ») (номер в государственном реестре бюро кредитных историй  077-00039-002)  квалифицированным бюро кредитных",
+"dt": "2026-12-23T15:11:00+03:00",
+"repeat": false
+},
+{
+"src": "ОКБ",
+"title": "Предварительные итоги льготного ипотечного кредитования в 2026 году",
+"link": "https://bki-okb.ru/press/news/predvaritelnye-itogi-lgotnogo-ipotechnogo-kreditovaniya-v-2026-godu",
+"dt": "2026-12-23T12:00:00+03:00",
+"desc": "",
+"repeat": false
+},
+{
+"src": "ОКБ (также НБКИ)",
+"title": "Кредитный рейтинг россиян по итогам ноября 2026 года",
+"link": "https://bki-okb.ru/press/news/kreditnyj-rejting-rossiyan-po-itogam-noyabrya-2026-goda",
+"dt": "2026-12-23T12:00:00+03:00",
+"desc": "",
+"repeat": false
+},
+{
+"src": "Финтехно",
+"title": "Изучаем один из самых интересных продуктовых запусков Сбера за год: собственный протокол агентной коммерции SberAIPay, который позволяет агентам искать…",
+"link": "https://t.me/fintexno/8974",
+"desc": "Изучаем один из самых интересных продуктовых запусков Сбера за год: собственный протокол агентной коммерции SberAIPay, который позволяет агентам искать товары, формировать корзину, оформлять и оплачивать заказы. \n\nКак это работает\n\n▶️ Пользователь устанавливает агенту специальный навык (skill) и локальное платёжное ПО SberPay CLI, авторизуется через Сбер ID, выбирает карту и определяет платёжные п",
+"dt": "2026-12-23T12:33:44+00:00",
+"via": "https://t.me/fintexno/8974",
+"ext": [],
+"repeat": false
+},
+{
+"src": "prospect.com.ru",
+"title": "Жители Башкирии перестают платить по ипотеке на вторичку. Долги выросли в разы за два года",
+"link": "https://prospect.com.ru/news/7263729/giteli-bashkirii-perestayut-platit-po-ipoteke-na-vtorichku-dolgi-vyrosli-v-razy-za-dva-goda.html",
+"desc": "Жители Башкирии перестают платить по ипотеке на вторичку. Долги выросли в разы за два года Жители Башкирии перестают платить по ипотеке на вторичку. Долги выросли в разы за два года Просроченная задолженность по ипотеке на вторичное жилье в",
+"dt": "2026-12-22T00:00:00+00:00",
+"repeat": false
+}
+],
+"items": [
+{
+"title": "\"Ренессанс Капитал\" ожидает снижения ключевой ставки ЦБ во втором квартале",
+"src": "Прайм",
+"link": "https://1prime.ru/20261223/kapital-876295622.html",
+"article_chars": 1268,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "До 200 000 сомов и 65 дней без процентов на каждую покупку: BAKAI представил новую кредитную карту",
+"src": "economist.kg",
+"link": "https://economist.kg/novosti-kompanii/2026/12/21/do-200-000-somov-i-65-dnei-bez-protsentov-na-kazhduiu-pokupku-bakai-predstavil-novuiu-kreditnuiu-kartu/",
+"article_chars": 2049,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Банк России признал бюро кредитных историй Акционерное общество «Технологичное бюро кредитных историй» квалифицированным бюро кредитных историй (23.12.2026)",
+"src": "Банк России",
+"link": "https://www.cbr.ru/press/PR/?file=639336351843267954CRHIST.htm",
+"article_chars": 3006,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Предварительные итоги льготного ипотечного кредитования в 2026 году",
+"src": "ОКБ",
+"link": "https://bki-okb.ru/press/news/predvaritelnye-itogi-lgotnogo-ipotechnogo-kreditovaniya-v-2026-godu",
+"article_chars": 3425,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Кредитный рейтинг россиян по итогам ноября 2026 года",
+"src": "ОКБ (также НБКИ)",
+"link": "https://bki-okb.ru/press/news/kreditnyj-rejting-rossiyan-po-itogam-noyabrya-2026-goda",
+"article_chars": 2856,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+},
+{
+"title": "Изучаем один из самых интересных продуктовых запусков Сбера за год: собственный протокол агентной коммерции SberAIPay, который позволяет агентам искать…",
+"src": "Финтехно",
+"link": "https://t.me/fintexno/8974",
+"article_chars": 0,
+"article_how": "канал",
+"extracted": {
+"facts": [],
+"why": ""
+},
+"code_dropped": [],
+"gate": "нет добавочной информации"
+},
+{
+"title": "Жители Башкирии перестают платить по ипотеке на вторичку. Долги выросли в разы за два года",
+"src": "prospect.com.ru",
+"link": "https://prospect.com.ru/news/7263729/giteli-bashkirii-perestayut-platit-po-ipoteke-na-vtorichku-dolgi-vyrosli-v-razy-za-dva-goda.html",
+"article_chars": 7000,
+"article_how": "http/trafilatura",
+"extraction_error": {
+"type": "Deferred",
+"http_status": null
+},
+"gate": "ошибка извлечения; содержание не оценено"
+}
+],
+"text": "",
+"dropped": 7,
+"kept": 0,
+"judged": 0,
+"cost_usd": 0.0,
+"seconds": 1657,
+"extraction_failures": 6,
+"source_failures": 0
+}
